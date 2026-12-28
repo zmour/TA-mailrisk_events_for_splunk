@@ -2,7 +2,7 @@
     "meta": {
         "name": "TA-mailrisk_events_for_splunk",
         "restRoot": "TA_mailrisk_events_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "MailRisk Email Threat Events Add-on for Splunk",
         "schemaVersion": "0.0.10",
         "supportedThemes": [
